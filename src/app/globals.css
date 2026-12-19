@@ -498,7 +498,7 @@ h1 em {
   border-left: 1px solid var(--line);
 }
 
-.flow-log .triggers {
+.triggers {
   list-style: none;
   margin: 0 16px;
   padding: 0;
@@ -517,7 +517,7 @@ h1 em {
   background: #f6f1ea;
 }
 
-.runs-title {
+.flow-log .runs-title {
   margin-top: 0;
 }
 
@@ -564,6 +564,10 @@ h1 em {
   display: flex;
   align-items: center;
   gap: 10px;
+  min-width: 0;
+}
+
+.sheet-file > div {
   min-width: 0;
 }
 
@@ -1434,6 +1438,12 @@ h1 em {
   gap: 6px;
 }
 
+.order-form > *,
+.order-form fieldset > *,
+.form-row > * {
+  min-width: 0;
+}
+
 .form-row {
   display: grid;
   grid-template-columns: 1.4fr 1fr;
@@ -1827,6 +1837,58 @@ h1 em {
 
   .form-row {
     grid-template-columns: 1fr;
+  }
+
+  .order-form {
+    padding: 16px;
+  }
+
+  .order-form header,
+  .order-form footer {
+    flex-wrap: wrap;
+  }
+
+  .order-form footer div {
+    flex: 1;
+    justify-content: flex-end;
+  }
+
+  .line {
+    grid-template-columns: minmax(0, 1fr) 64px auto;
+  }
+
+  .line select {
+    grid-column: 1 / -1;
+  }
+
+  .kpi span {
+    white-space: normal;
+  }
+
+  .sheet-top .btn {
+    padding: 6px 10px;
+  }
+
+  .invoice {
+    padding: 18px 14px;
+    font-size: 12.5px;
+  }
+
+  .inv-table th,
+  .inv-table td {
+    padding: 7px 4px;
+  }
+
+  .inv-table th {
+    font-size: 10.5px;
+  }
+
+  .inv-table td small {
+    display: none;
+  }
+
+  .inv-meta dl div {
+    gap: 10px;
   }
 
   .inv-head,
