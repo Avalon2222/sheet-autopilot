@@ -1,0 +1,7 @@
+ID,Nama,Jenis,Kota,WhatsApp,Email,Termin (hari)
+C01,Kafe Senandika,Kafe,Bandung,0812-5550-0101,order@senandika.example,7
+C02,Rumah Seduh Dago,Kafe,Bandung,0812-5550-0102,halo@rumahseduh.example,14
+C03,Ruang Tengah Coffee,Kafe,Jakarta,0812-5550-0103,finance@ruangtengah.example,14
+C04,Kedai Lantai Dua,Kafe,Cimahi,0812-5550-0104,kedai2@lantaidua.example,7
+C05,Toko Oleh-oleh Mekar,Reseller,Lembang,0812-5550-0105,mekar@oleholeh.example,7
+C06,PT Arunika Kreatif,Kantor,Jakarta,0812-5550-0106,ga@arunika.example,14
