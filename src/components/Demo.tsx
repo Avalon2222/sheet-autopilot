@@ -409,7 +409,7 @@ export function Demo() {
         <p>{t.footerNote}</p>
         <p>
           {t.builtBy}{" "}
-          <a href={lang === "id" ? "https://adfa-stones.vercel.app/id" : "https://adfa-stones.vercel.app"} target="_blank" rel="noreferrer">
+          <a href={lang === "id" ? "https://adfastones.com/id" : "https://adfastones.com"} target="_blank" rel="noreferrer">
             ADFA STONES
           </a>{" "}
           ·{" "}

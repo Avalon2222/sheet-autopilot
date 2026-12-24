@@ -6,7 +6,7 @@ Demo otomasi bisnis untuk UMKM: setiap order yang dicatat di Google Sheets langs
 
 **▶ Coba langsung: [sheet-autopilot.vercel.app](https://sheet-autopilot.vercel.app)**
 
-> **Concept project.** Kopi Lereng Roastery adalah bisnis fiktif dan semua datanya dummy. Otomasinya sendiri sungguhan: engine yang sama berjalan di browser pada demo, dan versi Apps Script-nya siap dipasang di Google Sheets milik klien. Dibuat oleh [ADFA STONES](https://adfa-stones.vercel.app).
+> **Concept project.** Kopi Lereng Roastery adalah bisnis fiktif dan semua datanya dummy. Otomasinya sendiri sungguhan: engine yang sama berjalan di browser pada demo, dan versi Apps Script-nya siap dipasang di Google Sheets milik klien. Dibuat oleh [ADFA STONES](https://adfastones.com).
 
 ![Ops Autopilot: sheet order, mesin otomasi, dan WhatsApp owner berdampingan](docs/screenshot.png)
 
