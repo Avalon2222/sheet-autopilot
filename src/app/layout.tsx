@@ -6,7 +6,7 @@ const description =
   "Order masuk ke Google Sheets, sisanya jalan sendiri: invoice, potong stok, konfirmasi WhatsApp, peringatan stok, tagihan, dan rekap harian. Demo otomasi bisnis yang bisa dicoba langsung.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sheet-autopilot.vercel.app"),
+  metadataBase: new URL("https://opsautopilot.adfastones.com"),
   title,
   description,
   openGraph: { title, description, type: "website", locale: "id_ID" },
