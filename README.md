@@ -4,7 +4,7 @@
 
 Demo otomasi bisnis untuk UMKM: setiap order yang dicatat di Google Sheets langsung dibuatkan invoice, stoknya dipotong, pelanggan dapat konfirmasi WhatsApp dan email, owner diberi tahu saat stok menipis, tagihan diingatkan sendiri, dan rekap harian datang pukul 21:00.
 
-**▶ Coba langsung: [sheet-autopilot.vercel.app](https://sheet-autopilot.vercel.app)**
+**▶ Coba langsung: [opsautopilot.adfastones.com](https://opsautopilot.adfastones.com)**
 
 > **Concept project.** Kopi Lereng Roastery adalah bisnis fiktif dan semua datanya dummy. Otomasinya sendiri sungguhan: engine yang sama berjalan di browser pada demo, dan versi Apps Script-nya siap dipasang di Google Sheets milik klien. Dibuat oleh [ADFA STONES](https://adfastones.com).
 
