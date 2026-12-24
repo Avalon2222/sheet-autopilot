@@ -234,7 +234,7 @@ export function Demo() {
   return (
     <>
       <header className="topbar">
-        <div className="brand">
+        <a className="brand" href="#" aria-label="Kopi Lereng">
           <span className="brand-mark" aria-hidden>
             KL
           </span>
@@ -243,7 +243,7 @@ export function Demo() {
             <small>{t.title}</small>
           </div>
           <span className="concept-badge">{t.concept}</span>
-        </div>
+        </a>
         <div className="top-right">
           <div className="sim-clock" title={t.simTime}>
             <span className={`live-dot ${speed ? "" : "off"}`} aria-hidden />
