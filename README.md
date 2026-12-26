@@ -64,4 +64,4 @@ Lihat [`apps-script/README.md`](apps-script/README.md). Ringkasnya: tempel `Code
 
 ## Lisensi
 
-[MIT](LICENSE)
+Hak cipta dilindungi, bukan open source. Lihat [LICENSE](LICENSE).
