@@ -6,6 +6,8 @@ const description =
   "Order masuk ke Google Sheets, sisanya jalan sendiri: invoice, potong stok, konfirmasi WhatsApp, peringatan stok, tagihan, dan rekap harian. Demo otomasi bisnis yang bisa dicoba langsung.";
 
 export const metadata: Metadata = {
+  // Demo untuk bisnis fiktif, jadi tidak perlu muncul di mesin pencari.
+  robots: { index: false, follow: false },
   metadataBase: new URL("https://opsautopilot.adfastones.com"),
   title,
   description,
